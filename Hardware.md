@@ -3,11 +3,11 @@ probs k type with better connector
 
 ## Micro Controller
 
-Arduino nano?
+Arduino nano
 
 ## Raspberry PI
 
-PI 4 probs or most powerful pi
+PI 4 B
 
 ## PI Display
 
@@ -19,4 +19,4 @@ no idea
 
 ## Case
 
-3d Print?
+3d Print - done by neil
