@@ -1,8 +1,13 @@
 ## Frontend
-react or angular. probs react
+* react
+   * use redux for state management
 
 ## backend
-nestjs
+* nestjs
+
+   * we can use websockets to send temp data to frontend
+   * use typeORM to connect and manage DB
+   * will need endpoints for google home - not sure how this works yet
 
 ## DataBase
 * MongoDB
