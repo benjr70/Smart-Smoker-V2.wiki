@@ -10,14 +10,6 @@
    * will need endpoints for google home - not sure how this works yet
 
 ## DataBase
-* MongoDB
-
-   * also has nice nestjs integration  
-
-   * pros - all in json would be easy to process data in backend
-
-   * con - has more overhead
-
 * SQLite - I’m now thinking of using this one
 
    * to use a SQL DB with nest we can use TypeORM to connect and manage   
