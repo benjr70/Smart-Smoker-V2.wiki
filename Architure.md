@@ -10,7 +10,7 @@
    * will need endpoints for google home - not sure how this works yet
 
 ## DataBase
-* SQLite - I’m now thinking of using this one
+* SQLite
 
    * to use a SQL DB with nest we can use TypeORM to connect and manage   
 
@@ -21,3 +21,5 @@
       *  its a relational DB and all data would need to be process(could be easy with nice nest integration)
 
       * will likely take more planning and possibly getting data from different tables at once
+
+   * Table design TBA
