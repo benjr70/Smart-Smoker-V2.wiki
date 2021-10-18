@@ -2,7 +2,7 @@
 * react
    * use redux for state management
 
-## backend
+## Backend
 * nestjs
 
    * we can use websockets to send temp data to frontend
