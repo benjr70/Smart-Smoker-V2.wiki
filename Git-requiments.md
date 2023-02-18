@@ -5,7 +5,7 @@ Branch naming
 * example feature/SS2-14-login
 
 all changes must come from a separate branch and merged to master via a PR. 
-ABSOULTLY NO COMMITING DIECTLY TO MASTER
+DO NOT COMMIT STRAIGHT TO MASTER
 
 PR Requirments
 * must be rebase off of latest master
