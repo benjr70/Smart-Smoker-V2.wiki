@@ -1,0 +1,1 @@
+` docker build -f apps/smoker/Dockerfile --platform linux/arm/v7  -t benjr70/smart_smoker:smokerTest .`
