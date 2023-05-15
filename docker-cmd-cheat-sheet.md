@@ -4,7 +4,7 @@
 
 * pull and run smoker image on pi
 * `docker pull benjr70/smart_smoker:smokerTest`
-* `docker run -p 8080:8080benjr70/smart_smoker:smokerTest`
+* `docker run -p 8080:8080 benjr70/smart_smoker:smokerTest`
 
 * From base folder build and push test device service image 
 * ` docker build -f apps/device-service/Dockerfile --platform linux/arm/v7  -t benjr70/smart_smoker:device-serviceTest .`
